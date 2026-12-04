@@ -1,7 +1,10 @@
 <!-- mcp-name: tools.structura/structura -->
 
 # Structura MCP
+
 ![Logo Structura](assets/structura-logo.svg)
+
+[![mcptry](https://mcptry.com/badge/tools.structura/structura)](https://mcptry.com/servers/tools.structura/structura)
 
 Public information page for the **Structura** [Model Context Protocol](https://modelcontextprotocol.io)
 (MCP) server — the remote MCP endpoint that lets AI coding agents (Claude Code, OpenCode, Codex,
